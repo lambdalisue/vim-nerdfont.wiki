@@ -1,3 +1,9 @@
+## Extensions
+
+- [fern-renderer-nerdfont.vim](https://github.com/lambdalisue/fern-renderer-nerdfont.vim): support [fern.vim](https://github.com/lambdalisue/fern.vim)
+- [vim-startify-renderer-nerdfont](https://github.com/csch0/vim-startify-renderer-nerdfont): support [vim-startify](https://github.com/mhinz/vim-startify)
+- [airline-renderer-nerdfont.vim](https://github.com/Freed-Wu/airline-renderer-nerdfont.vim): support [vim-airline](https://github.com/vim-airline/vim-airline)
+
 ## Tips
 ### Fix TOFU on Cica
 ```vimscript
